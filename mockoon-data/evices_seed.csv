@@ -1,0 +1,16 @@
+id,name,type,status,ip,location_name,location_lat,location_lng,last_seen,vendor,model,battery,notes
+1,Sony AlphaCam X1,camera,online,192.168.1.10,Pos Pusat - Jakarta,-6.175392,106.827153,2025-10-13T07:15:30Z,Sony,AlphaCam-X1,,Monitoring utama gerbang barat
+2,DJI Phantom 4,drone,offline,192.168.1.11,Gudang Utama - Bandung,-6.914744,107.60981,2025-10-12T12:45:00Z,DJI,Phantom 4,68,Perlu pengecekan ulang propeller
+3,Ubiquiti NanoStation M5,repeater,online,192.168.1.12,Menara Transmisi - Surabaya,-7.257472,112.752088,2025-10-13T09:22:10Z,Ubiquiti,NanoStation M5,,
+4,Canon EOS R5C,camera,online,192.168.1.13,Lobby Utama - Jakarta,-6.176223,106.828567,2025-10-13T10:30:15Z,Canon,EOS R5C,,Kamera 4K untuk live monitoring
+5,DJI Mavic 3 Pro,drone,online,192.168.1.14,Area Parkir - Semarang,-6.966667,110.416664,2025-10-13T08:45:22Z,DJI,Mavic 3 Pro,85,Drone untuk patrol area luas
+6,TP-Link RE650,repeater,offline,192.168.1.15,Kantor Cabang - Yogyakarta,-7.797068,110.370529,2025-10-11T16:20:00Z,TP-Link,RE650,,Offline sejak kemarin, perlu pengecekan
+7,Hikvision DS-2CD2385,camera,online,192.168.1.16,Pintu Masuk - Bali,-8.409518,115.188919,2025-10-13T11:05:40Z,Hikvision,DS-2CD2385,,IP Camera dengan night vision
+8,Autel EVO II,drone,online,192.168.1.17,Pelabuhan - Makassar,-5.147665,119.432732,2025-10-13T09:50:12Z,Autel,EVO II,42,Battery rendah, segera charge
+9,Netgear Nighthawk X6S,repeater,online,192.168.1.18,Data Center - Jakarta,-6.174465,106.822745,2025-10-13T11:12:30Z,Netgear,Nighthawk X6S,,Tri-band repeater untuk koneksi stabil
+10,Axis P3245-LV,camera,offline,192.168.1.19,Parkir Basement - Medan,3.595196,98.672226,2025-10-10T14:30:00Z,Axis,P3245-LV,,Offline 3 hari, kemungkinan kabel putus
+11,Parrot Anafi USA,drone,online,192.168.1.20,Perkebunan - Lampung,-5.429722,105.262222,2025-10-13T10:20:45Z,Parrot,Anafi USA,91,Drone untuk mapping area perkebunan
+12,Linksys RE9000,repeater,online,192.168.1.21,Hotel Resort - Lombok,-8.652222,116.324444,2025-10-13T11:18:00Z,Linksys,RE9000,,Coverage untuk area resort 2 hektar
+13,Dahua IPC-HFW5831E,camera,online,192.168.1.22,Warehouse - Tangerang,-6.178306,106.631889,2025-10-13T11:25:10Z,Dahua,IPC-HFW5831E,,8MP starlight camera
+14,DJI Mini 3 Pro,drone,offline,192.168.1.23,Kampus - Depok,-6.363889,106.831944,2025-10-12T18:40:00Z,DJI,Mini 3 Pro,15,Battery habis, perlu di-charge
+15,Asus RP-AX58,repeater,online,192.168.1.24,Co-Working Space - Surabaya,-7.265757,112.734146,2025-10-13T11:30:22Z,Asus,RP-AX58,,WiFi 6 repeater untuk 100+ devices

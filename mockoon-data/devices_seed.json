@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "name": "Sony AlphaCam X1",
+    "type": "camera",
+    "status": "online",
+    "ip": "192.168.1.10",
+    "location_name": "Pos Pusat - Jakarta",
+    "location": {
+      "lat": -6.175392,
+      "lng": 106.827153
+    },
+    "last_seen": "2025-10-13T07:15:30Z",
+    "vendor": "Sony",
+    "model": "AlphaCam-X1",
+    "battery": null,
+    "notes": "Monitoring utama gerbang barat"
+  },
+  {
+    "id": 2,
+    "name": "DJI Phantom 4",
+    "type": "drone",
+    "status": "offline",
+    "ip": "192.168.1.11",
+    "location_name": "Gudang Utama - Bandung",
+    "location": {
+      "lat": -6.914744,
+      "lng": 107.60981
+    },
+    "last_seen": "2025-10-12T12:45:00Z",
+    "vendor": "DJI",
+    "model": "Phantom 4",
+    "battery": 68,
+    "notes": "Perlu pengecekan ulang propeller"
+  },
+  {
+    "id": 3,
+    "name": "Ubiquiti NanoStation M5",
+    "type": "repeater",
+    "status": "online",
+    "ip": "192.168.1.12",
+    "location_name": "Menara Transmisi - Surabaya",
+    "location": {
+      "lat": -7.257472,
+      "lng": 112.752088
+    },
+    "last_seen": "2025-10-13T09:22:10Z",
+    "vendor": "Ubiquiti",
+    "model": "NanoStation M5",
+    "battery": null,
+    "notes": null
+  },
+  {
+    "id": 4,
+    "name": "Canon EOS R5C",
+    "type": "camera",
+    "status": "online",
+    "ip": "192.168.1.13",
+    "location_name": "Lobby Utama - Jakarta",
+    "location": {
+      "lat": -6.176223,
+      "lng": 106.828567
+    },
+    "last_seen": "2025-10-13T10:30:15Z",
+    "vendor": "Canon",
+    "model": "EOS R5C",
+    "battery": null,
+    "notes": "Kamera 4K untuk live monitoring"
+  },
+  {
+    "id": 5,
+    "name": "DJI Mavic 3 Pro",
+    "type": "drone",
+    "status": "online",
+    "ip": "192.168.1.14",
+    "location_name": "Area Parkir - Semarang",
+    "location": {
+      "lat": -6.966667,
+      "lng": 110.416664
+    },
+    "last_seen": "2025-10-13T08:45:22Z",
+    "vendor": "DJI",
+    "model": "Mavic 3 Pro",
+    "battery": 85,
+    "notes": "Drone untuk patrol area luas"
+  },
+  {
+    "id": 6,
+    "name": "TP-Link RE650",
+    "type": "repeater",
+    "status": "offline",
+    "ip": "192.168.1.15",
+    "location_name": "Kantor Cabang - Yogyakarta",
+    "location": {
+      "lat": -7.797068,
+      "lng": 110.370529
+    },
+    "last_seen": "2025-10-11T16:20:00Z",
+    "vendor": "TP-Link",
+    "model": "RE650",
+    "battery": null,
+    "notes": "Offline sejak kemarin, perlu pengecekan"
+  },
+  {
+    "id": 7,
+    "name": "Hikvision DS-2CD2385",
+    "type": "camera",
+    "status": "online",
+    "ip": "192.168.1.16",
+    "location_name": "Pintu Masuk - Bali",
+    "location": {
+      "lat": -8.409518,
+      "lng": 115.188919
+    },
+    "last_seen": "2025-10-13T11:05:40Z",
+    "vendor": "Hikvision",
+    "model": "DS-2CD2385",
+    "battery": null,
+    "notes": "IP Camera dengan night vision"
+  },
+  {
+    "id": 8,
+    "name": "Autel EVO II",
+    "type": "drone",
+    "status": "online",
+    "ip": "192.168.1.17",
+    "location_name": "Pelabuhan - Makassar",
+    "location": {
+      "lat": -5.147665,
+      "lng": 119.432732
+    },
+    "last_seen": "2025-10-13T09:50:12Z",
+    "vendor": "Autel",
+    "model": "EVO II",
+    "battery": 42,
+    "notes": "Battery rendah, segera charge"
+  },
+  {
+    "id": 9,
+    "name": "Netgear Nighthawk X6S",
+    "type": "repeater",
+    "status": "online",
+    "ip": "192.168.1.18",
+    "location_name": "Data Center - Jakarta",
+    "location": {
+      "lat": -6.174465,
+      "lng": 106.822745
+    },
+    "last_seen": "2025-10-13T11:12:30Z",
+    "vendor": "Netgear",
+    "model": "Nighthawk X6S",
+    "battery": null,
+    "notes": "Tri-band repeater untuk koneksi stabil"
+  },
+  {
+    "id": 10,
+    "name": "Axis P3245-LV",
+    "type": "camera",
+    "status": "offline",
+    "ip": "192.168.1.19",
+    "location_name": "Parkir Basement - Medan",
+    "location": {
+      "lat": 3.595196,
+      "lng": 98.672226
+    },
+    "last_seen": "2025-10-10T14:30:00Z",
+    "vendor": "Axis",
+    "model": "P3245-LV",
+    "battery": null,
+    "notes": "Offline 3 hari, kemungkinan kabel putus"
+  },
+  {
+    "id": 11,
+    "name": "Parrot Anafi USA",
+    "type": "drone",
+    "status": "online",
+    "ip": "192.168.1.20",
+    "location_name": "Perkebunan - Lampung",
+    "location": {
+      "lat": -5.429722,
+      "lng": 105.262222
+    },
+    "last_seen": "2025-10-13T10:20:45Z",
+    "vendor": "Parrot",
+    "model": "Anafi USA",
+    "battery": 91,
+    "notes": "Drone untuk mapping area perkebunan"
+  },
+  {
+    "id": 12,
+    "name": "Linksys RE9000",
+    "type": "repeater",
+    "status": "online",
+    "ip": "192.168.1.21",
+    "location_name": "Hotel Resort - Lombok",
+    "location": {
+      "lat": -8.652222,
+      "lng": 116.324444
+    },
+    "last_seen": "2025-10-13T11:18:00Z",
+    "vendor": "Linksys",
+    "model": "RE9000",
+    "battery": null,
+    "notes": "Coverage untuk area resort 2 hektar"
+  },
+  {
+    "id": 13,
+    "name": "Dahua IPC-HFW5831E",
+    "type": "camera",
+    "status": "online",
+    "ip": "192.168.1.22",
+    "location_name": "Warehouse - Tangerang",
+    "location": {
+      "lat": -6.178306,
+      "lng": 106.631889
+    },
+    "last_seen": "2025-10-13T11:25:10Z",
+    "vendor": "Dahua",
+    "model": "IPC-HFW5831E",
+    "battery": null,
+    "notes": "8MP starlight camera"
+  },
+  {
+    "id": 14,
+    "name": "DJI Mini 3 Pro",
+    "type": "drone",
+    "status": "offline",
+    "ip": "192.168.1.23",
+    "location_name": "Kampus - Depok",
+    "location": {
+      "lat": -6.363889,
+      "lng": 106.831944
+    },
+    "last_seen": "2025-10-12T18:40:00Z",
+    "vendor": "DJI",
+    "model": "Mini 3 Pro",
+    "battery": 15,
+    "notes": "Battery habis, perlu di-charge"
+  },
+  {
+    "id": 15,
+    "name": "Asus RP-AX58",
+    "type": "repeater",
+    "status": "online",
+    "ip": "192.168.1.24",
+    "location_name": "Co-Working Space - Surabaya",
+    "location": {
+      "lat": -7.265757,
+      "lng": 112.734146
+    },
+    "last_seen": "2025-10-13T11:30:22Z",
+    "vendor": "Asus",
+    "model": "RP-AX58",
+    "battery": null,
+    "notes": "WiFi 6 repeater untuk 100+ devices"
+  }
+]
