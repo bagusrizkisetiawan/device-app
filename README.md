@@ -221,9 +221,10 @@ Tantangan berikutnya adalah bagaimana **mengatur sinkronisasi data** antara API 
 
 🔹 **Solusi yang diambil:**  
 Saya membuat mekanisme sederhana di mana:
-- Aplikasi akan **mencoba memuat data dari API terlebih dahulu selama 5 detik.**
-- Jika **API tidak memberikan data baru**, maka aplikasi akan otomatis menggunakan data dari **Room Database** yang sudah tersimpan sebelumnya.
-- Pendekatan ini membuat aplikasi terasa lebih cepat dan tetap dapat berfungsi meskipun koneksi tidak stabil.
+- Saat aplikasi dijalankan, sistem akan mencoba memuat data dari API terlebih dahulu.
+- Jika API tidak memberikan data baru, maka aplikasi akan otomatis menggunakan data lokal dari Room Database.
+- Setiap kali API berhasil diakses, data akan diperbarui dan disimpan kembali ke Room untuk memastikan ketersediaan data saat offline.
+- Seluruh tampilan aplikasi (seperti daftar perangkat dan statusnya) selalu membaca dari Room Database sehingga tetap konsisten, baik online maupun offline.
 
 ---
 
